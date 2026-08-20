@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Deep Focus, a pomodoro timer that goes fishing</title>
+  <meta name="description" content="A pomodoro study timer where a pixel cat fishes while you work. There is no progress ring. The timer is a fishing line, and time is depth.">
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/silkscreen-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deep Focus, a pomodoro timer that goes fishing">
+  <meta property="og:description" content="There is no progress ring. The timer is a fishing line, and time is depth.">
+  <meta name="twitter:card" content="summary">
+  <!-- TODO before launch: add og:url and og:image once the domain is settled. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="mark" src="/assets/img/mark.svg" alt="" width="24" height="24">Deep Focus</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">iOS and web</p>
+        <h1>A pomodoro timer that goes fishing.</h1>
+        <p class="lede">A pixel cat sits on a dock and fishes while you work. Finish a session, catch a fish, spend the coins on rods, boats and stranger places to fish.</p>
+        <p class="btn-row">
+          <a class="btn" href="/web/">Play the web version</a>
+          <a class="btn btn-ghost" href="#depth">How it works</a>
+        </p>
+        <p class="note">The timer is free, forever, on web and iOS.</p>
+      </div>
+      <div class="hero-art">
+        <div class="scene">
+          <img src="/assets/img/hero-scene.svg" alt="A pixel cat fishing from a dock at dusk. The line drops from the surface down into dark water where fish drift past." width="200" height="150">
+          <div class="scene-hud">
+            <span class="scene-clock">25:00</span>
+            <span class="scene-sub">25m down / 25m</span>
+          </div>
+          <span class="scene-place">Home Dock</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="depth">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The idea</p>
+        <h2>Time is depth</h2>
+        <p>There is no progress ring anywhere in this app. The timer is a fishing line sinking through a cross section of water, and the clock rides the bobber down as the session runs. Where the line stops is which water you fished in, and that decides what you catch.</p>
+        <p>A longer session is not rewarded with a bigger number on a badge. It is rewarded with visibly darker water and fish you cannot otherwise reach.</p>
+      </div>
+
+      <div class="depth">
+        <div class="depth-row">
+          <span class="depth-time">Under 15 min</span>
+          <div>
+            <span class="depth-zone">Shallows</span>
+            <p class="depth-desc">Bright water, busy with common fish. Good for a quick reset.</p>
+          </div>
+        </div>
+        <div class="depth-row">
+          <span class="depth-time">15 to 29 min</span>
+          <div>
+            <span class="depth-zone">The Reef</span>
+            <p class="depth-desc">The default 25 minute session lands here.</p>
+          </div>
+        </div>
+        <div class="depth-row">
+          <span class="depth-time">30 to 44 min</span>
+          <div>
+            <span class="depth-zone">Deep Water</span>
+            <p class="depth-desc">Colder, quieter, and the silhouettes start getting strange.</p>
+          </div>
+        </div>
+        <div class="depth-row">
+          <span class="depth-time">45 min and over</span>
+          <div>
+            <span class="depth-zone">The Abyss</span>
+            <p class="depth-desc">Almost black. Some fish live nowhere else.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat"><b>54</b><span>fish species</span></div>
+        <div class="stat"><b>7</b><span>places to fish</span></div>
+        <div class="stat"><b>5</b><span>rarity levels</span></div>
+        <div class="stat"><b>4</b><span>depth zones</span></div>
+        <div class="stat"><b>3</b><span>boats</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="places">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Seven places</p>
+        <h2>Travel repaints the whole screen</h2>
+        <p>Each place has its own palette, its own fish and one absurd landmark. Moving to a new one changes the sky, the water, the lake floor, the dock and the tint of the silhouettes drifting past.</p>
+      </div>
+
+      <div class="places">
+        <article class="place">
+          <img src="/assets/img/places/home-dock.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>Home Dock</h3>
+            <p>Dusk lake, small lighthouse. Where you start.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/donut-reef.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>Donut Reef</h3>
+            <p>Teal water, pink sky, a colossal sprinkled donut on the horizon.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/the-big-cup.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>The Big Cup</h3>
+            <p>Brown water, a giant coffee mug, still steaming.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/rubber-duck-bay.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>Rubber Duck Bay</h3>
+            <p>Bright daylight blue, an enormous rubber duck.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/sunken-ruins.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>Sunken Ruins</h3>
+            <p>Mossy green, broken columns.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/drowned-arcade.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>Drowned Arcade</h3>
+            <p>Near black violet, a cabinet still glowing underwater.</p>
+          </div>
+        </article>
+        <article class="place">
+          <img src="/assets/img/places/the-big-can.svg" alt="" width="64" height="40">
+          <div class="place-body">
+            <h3>The Big Can</h3>
+            <p>A tipped soda can in red water. No shoreline.</p>
+            <span class="tag boat">Boat only</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="note" style="margin-top:1.5rem">Boats add depth on top of your rod, and open six offshore fish that will not bite from the dock.</p>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The tank</p>
+        <h2>54 fish to find</h2>
+        <p>Every catch goes in the tank. Rarity runs from common to mythic, and the rarest things in the water only show up deep, late, or somewhere absurd.</p>
+      </div>
+
+      <p class="rarity-key">
+        <span class="r-common">Common</span>
+        <span class="r-uncommon">Uncommon</span>
+        <span class="r-rare">Rare</span>
+        <span class="r-epic">Epic</span>
+        <span class="r-mythic">Mythic</span>
+      </p>
+
+      <div class="tank">
+        <div class="fish">
+          <img src="/assets/img/fish/minnow.svg" alt="" width="10" height="7">
+          <span class="fish-name">Minnow</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/sun-perch.svg" alt="" width="10" height="7">
+          <span class="fish-name">Sun Perch</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/greenling.svg" alt="" width="10" height="7">
+          <span class="fish-name">Greenling</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/dockside-koi.svg" alt="" width="10" height="7">
+          <span class="fish-name">Dockside Koi</span>
+          <span class="fish-rarity r-rare">rare</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/lanternfish.svg" alt="" width="10" height="7">
+          <span class="fish-name">Lanternfish</span>
+          <span class="fish-rarity r-epic">epic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/tide-warden.svg" alt="" width="10" height="7">
+          <span class="fish-name">Tide Warden</span>
+          <span class="fish-rarity r-mythic">mythic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/sprinkle-fry.svg" alt="" width="10" height="7">
+          <span class="fish-name">Sprinkle Fry</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/glazed-goby.svg" alt="" width="10" height="7">
+          <span class="fish-name">Glazed Goby</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/jelly-filled.svg" alt="" width="10" height="7">
+          <span class="fish-name">Jelly Filled</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/frosted-ray.svg" alt="" width="10" height="7">
+          <span class="fish-name">Frosted Ray</span>
+          <span class="fish-rarity r-rare">rare</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/old-fashioned.svg" alt="" width="10" height="7">
+          <span class="fish-name">Old Fashioned</span>
+          <span class="fish-rarity r-epic">epic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/bean-crab.svg" alt="" width="10" height="7">
+          <span class="fish-name">Bean Crab</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/creamer-jelly.svg" alt="" width="10" height="7">
+          <span class="fish-name">Creamer Jelly</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/espresso-eel.svg" alt="" width="10" height="7">
+          <span class="fish-name">Espresso Eel</span>
+          <span class="fish-rarity r-uncommon">uncommon</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/latte-ray.svg" alt="" width="10" height="7">
+          <span class="fish-name">Latte Ray</span>
+          <span class="fish-rarity r-uncommon">uncommon</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/the-last-drop.svg" alt="" width="10" height="7">
+          <span class="fish-name">The Last Drop</span>
+          <span class="fish-rarity r-epic">epic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/third-refill.svg" alt="" width="10" height="7">
+          <span class="fish-name">Third Refill</span>
+          <span class="fish-rarity r-mythic">mythic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/soap-minnow.svg" alt="" width="10" height="7">
+          <span class="fish-name">Soap Minnow</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/bath-bubble.svg" alt="" width="10" height="7">
+          <span class="fish-name">Bath Bubble</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/duckling.svg" alt="" width="10" height="7">
+          <span class="fish-name">Duckling</span>
+          <span class="fish-rarity r-uncommon">uncommon</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/rubber-ray.svg" alt="" width="10" height="7">
+          <span class="fish-name">Rubber Ray</span>
+          <span class="fish-rarity r-uncommon">uncommon</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/the-big-shadow.svg" alt="" width="10" height="7">
+          <span class="fish-name">The Big Shadow</span>
+          <span class="fish-rarity r-epic">epic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/porcelain-koi.svg" alt="" width="10" height="7">
+          <span class="fish-name">Porcelain Koi</span>
+          <span class="fish-rarity r-mythic">mythic</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/silt-goby.svg" alt="" width="10" height="7">
+          <span class="fish-name">Silt Goby</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/moss-crab.svg" alt="" width="10" height="7">
+          <span class="fish-name">Moss Crab</span>
+          <span class="fish-rarity r-common">common</span>
+        </div>
+        <div class="fish">
+          <img src="/assets/img/fish/column-eel.svg" alt="" width="10" height="7">
+          <span class="fish-name">Column Eel</span>
+          <span class="fish-rarity r-uncommon">uncommon</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+        <div class="fish locked">
+          <span class="blank" aria-hidden="true"></span>
+          <span class="fish-name">???</span>
+          <span class="fish-rarity">Uncaught</span>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:1.5rem">Names you meet further out: Cruller Eel, Squeak Shark, Oracle Jelly, Pale Leviathan, Zero Sugar, Final Boss.</p>
+    </div>
+  </section>
+
+  <section id="free">
+    <div class="wrap">
+      <div class="callout">
+        <h2>The timer is never paywalled</h2>
+        <p>Unlimited sessions, unlimited breaks and full stats are free forever, on web and on iOS. Money buys more world to fish in, not permission to concentrate.</p>
+        <p>Miss a session and nothing bad happens. Reeling in early gives you nothing, and the app says so plainly. That is the whole penalty.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Web pricing</p>
+        <h2>Pay once, or do not pay</h2>
+        <p>The free tier is a real tier. If you want the rest of the map, Deep Pass is a one time purchase.</p>
+      </div>
+      <div class="tiers">
+
+        <article class="tier">
+          <h3>Shore Pass</h3>
+          <p class="price">Free<small>No account, no card</small></p>
+          <ul>
+            <li>Unlimited focus sessions</li>
+            <li>Unlimited breaks and full stats</li>
+            <li>2 places to fish</li>
+            <li>13 fish to catch</li>
+            <li>Rods and bait</li>
+            <li class="no">Boats, tackle, hats, tank glass</li>
+          </ul>
+          <a class="btn btn-ghost" href="/web/">Play now</a>
+        </article>
+
+        <article class="tier feature">
+          <span class="tier-flag">Best value</span>
+          <h3>Deep Pass</h3>
+          <!-- TODO before launch: replace the placeholder with the real price. -->
+          <p class="price price-todo">$0.00<small>One time purchase, not a subscription</small></p>
+          <ul>
+            <li>Everything in Shore Pass</li>
+            <li>All 7 places to fish</li>
+            <li>All 54 fish</li>
+            <li>Rods and bait</li>
+            <li>Boats, tackle, hats and tank glass</li>
+            <li>Yours after one payment</li>
+          </ul>
+          <a class="btn" href="/pricing.html#buy">Get Deep Pass</a>
+        </article>
+
+        <article class="tier soon">
+          <span class="tier-flag">Not available yet</span>
+          <h3>Lighthouse</h3>
+          <p class="price">Not on sale<small>Subscription, when it is ready</small></p>
+          <ul>
+            <li>Everything in Deep Pass</li>
+            <li class="no">Sync across devices, not built yet</li>
+            <li class="no">Session history CSV export, not built yet</li>
+          </ul>
+          <a class="btn btn-ghost" href="/pricing.html#lighthouse">Read why</a>
+        </article>
+
+      </div>
+      <p class="btn-row" style="margin-top:2rem">
+        <a class="btn btn-ghost" href="/pricing.html">Full comparison</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="pixel" style="color:var(--foam);margin-bottom:.35rem">Deep Focus</p>
+      <p style="margin:0">A pomodoro timer that goes fishing.</p>
+      <p class="note" style="margin:.6rem 0 0">No ads. No tracking. No account. Saves stay on your device.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="mailto:support@example.com">Email</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
