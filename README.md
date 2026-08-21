@@ -134,3 +134,9 @@ Silkscreen for headings, self hosted in `assets/fonts/` as woff2 (about 8 KB eac
 under the SIL Open Font License (`assets/fonts/OFL.txt`). Body text uses the system
 sans stack, so it needs no download. Nothing is loaded from Google Fonts, which keeps
 the "no tracking" line on the site honest for the site itself.
+
+## Also in this repository
+
+`FoodLens/` is a separate iOS app and shares nothing with this site. It finds
+meals inside a budget from a photo of what you already have, and maps food
+resources nearby. See `FoodLens/README.md`.
