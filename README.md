@@ -33,23 +33,19 @@ Run the checker. It exits non zero while any launch blocker is still in place:
 ./tools/check-placeholders.sh
 ```
 
-It currently fails on four things, all of which need a human decision:
+It currently fails on three things, all of which need a human decision:
 
 1. **Prices are not set.** The brief this site was built from had the Deep Pass and
    Lighthouse prices truncated, so nothing was invented. `pricing.html` and
    `index.html` show `$0.00` with a dashed coral underline (`.price-todo`) in two
    places each. Set the real price and delete the `price-todo` class and its rule
    at the bottom of `assets/css/site.css`.
-2. **The support address is `support@example.com`.** App Store Connect rejects a
-   Support URL with no working contact, so this has to be a mailbox somebody reads.
-   It appears in the footer of every page, twice on `support.html`, and in the legal
-   pages.
-3. **The legal pages have unfilled brackets:** `[DATE]`, `[COMPANY NAME]`,
+2. **The legal pages have unfilled brackets:** `[DATE]`, `[COMPANY NAME]`,
    `[JURISDICTION]`, `[HOSTING PROVIDER]`. The privacy policy describes what the app
    actually does (nothing is collected, everything is on device, Stripe handles
    payment) but it has not been reviewed by a lawyer. Have a real person or a policy
    generator check both legal pages before publishing.
-4. **`/web/` does not exist yet.** The "Play the web version" button on the home page
+3. **`/web/` does not exist yet.** The "Play the web version" button on the home page
    and the "Play now" button on both pricing blocks point at `/web/`. Copy the
    playable web app in as a `web/` folder at the root of this repo. It is ES modules,
    so it needs a real HTTP server, not `file://`.

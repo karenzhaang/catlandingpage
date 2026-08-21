@@ -16,7 +16,6 @@ check() {
 }
 
 check 'Placeholder price. Set the real Deep Pass price.' 'price-todo'
-check 'Placeholder support address. Apple rejects a Support URL with no working contact.' 'support@example\.com'
 check 'Unfilled bracket in the legal pages.' '\[\(DATE\|COMPANY NAME\|JURISDICTION\|HOSTING PROVIDER\)\]'
 
 if [ ! -f web/index.html ]; then

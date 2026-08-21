@@ -127,6 +127,14 @@ p { margin: 0 0 1rem; }
 .btn-ghost:hover { background: var(--deep); border-color: var(--foam); color: var(--foam); }
 .btn-row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
 
+/* The support address, sat under its button. Pixel type plus a long address
+   overflows a narrow phone, so it breaks rather than pushing the page wide. */
+.mail-address {
+  font-family: var(--pixel); font-size: .85rem; letter-spacing: .03em;
+  margin-top: -.35rem; word-break: break-all;
+}
+.mail-address a { text-decoration-color: var(--sun); }
+
 /* ---------- sections ---------- */
 
 section { padding: clamp(3rem, 8vw, 5.5rem) 0; border-top: 2px solid var(--line); }
